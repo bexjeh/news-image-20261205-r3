@@ -379,7 +379,7 @@ BRIEFS = [
     (23, "SPACE", "China fires satellite weapon", "Reuters"),
     (24, "SENKAKUS", "Japan scrambles jets", "Kyodo"),
     (25, "FINLAND", "Russia adds border sites", "Reuters"),
-    (26, "SAROV", "Five killed in nuclear blast", "Horizon"),
+    (26, "CYBER", "AI hackers hit CIA, FBI", "NYT"),
     (27, "GAZA", "Floods swamp tent camps", "UN"),
 ]
 
@@ -395,7 +395,7 @@ NUMBERS = [
 TICKER = ("Fujian fire kills 26  \u2022  F-16 down near Hormuz  \u2022  "
            "Kyiv mall hit  \u2022  Papua toll 62  \u2022  Bitcoin -16%")
 
-DATECHECK = ("Kyiv embassy hit (2 Dec)  \u2022  El Ni\u00f1o warning (3 Dec)  \u2022  "
+DATECHECK = ("Sarov blast (4 Dec)  \u2022  Kyiv embassy hit (2 Dec)  \u2022  El Ni\u00f1o warning (3 Dec)  \u2022  "
              "Ethiopia overhaul approved (3 Dec)  \u2022  Horn of Africa $2.8bn "
              "appeal (2 Dec)  \u2022  Epstein bill (2 Dec)  \u2022  FBI rate 6.00% (4 Dec)")
 
